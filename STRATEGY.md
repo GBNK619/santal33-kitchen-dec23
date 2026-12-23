@@ -24,7 +24,8 @@ maceration, chill-and-filter if cloudy.
 
 Safety is specific rather than decorative: obey each supplier's SDS/IFRA
 limit with the weakest winning, a 24-hour inner-elbow patch test, no broken
-skin or eyes, flammable-alcohol handling, no ingestion, personal use only.
+or irritated skin or eyes, flammable-alcohol handling, no ingestion,
+personal use only.
 That keeps the formula credible on realism, balance, clarity and safety —
 the four judging axes — within the 1,000-character limit.
 

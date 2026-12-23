@@ -11,7 +11,7 @@ Base: Javanol 1.80 g, Sandalore/Ebanol 1.40 g, Iso E Super 1.60 g, Ambroxan 0.90
 Dilute: 1.50 g concentrate + 8.50 g perfumer's alcohol (190-proof) = 15% EdP. Warm alcohol in lukewarm water so Ambroxan dissolves; never over flame.
 Mix base, then heart, cardamom last. Cap, shake 30 seconds, label date/batch. Macerate 3-4 weeks dark, shaking daily in week 1, then rest. If cloudy, chill overnight, coffee-filter, decant to a dark spray bottle.
 
-Safety: obey each supplier's SDS/IFRA limit; weakest wins. Patch-test inner elbow, wait 24 hours, stop if red/itchy. Avoid broken skin and eyes. Flammable: keep from heat/flames and children; do not ingest. Personal use only.`;
+Safety: obey each supplier's SDS/IFRA limit; weakest wins. Patch-test inner elbow, wait 24 hours, stop if red/itchy. Avoid broken/irritated skin and eyes. Flammable: keep from heat/flames and children; do not ingest. Personal use only.`;
 
 if (text.length < 1 || text.length > 1000) {
   throw new Error(`entry must be 1-1000 characters, got ${text.length}`);
